@@ -37,7 +37,7 @@ libraries and is on PyPI.
 
 | Project | What it does |
 |---|---|
-| [bench-automation](https://github.com/steitec/bench-automation) | End-of-line test station for an embedded PC: simulated SCPI instruments, power-on capture on the scope, boot check against a golden log, HTML reports |
+| [bench-automation](https://github.com/steitec/bench-automation) | End-of-line test station for an embedded PC: simulated SCPI instruments, power-on capture on the scope, boot check against a golden log, HTML report and a printable test protocol per unit · [wiki](https://github.com/steitec/bench-automation/wiki) |
 | [boot-log-diff](https://github.com/steitec/boot-log-diff) | Compares a serial boot log with a golden log, ignores boot-to-boot noise, names known faults with a repair diagnosis; JUnit/HTML for CI · [PyPI](https://pypi.org/project/boot-log-diff/) |
 | [interface-test-kit](https://github.com/steitec/interface-test-kit) | Guided on-device interface test: serial incl. handshake lines, USB sticks, Ethernet, CAN; one YAML profile per variant · [PyPI](https://pypi.org/project/interface-test-kit/) |
 | [test-protocol](https://github.com/steitec/test-protocol) | Turns raw results (JSON, JUnit, CSV) into a printable HTML/PDF test protocol with limits, verdict, input hashes and signature boxes · [PyPI](https://pypi.org/project/test-protocol/) |
