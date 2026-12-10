@@ -61,7 +61,7 @@ firmwares on the device at once; the others run standalone or as a T-Boot slot.
 - [vaultwarden-for-android](https://github.com/steitec/vaultwarden-for-android) — Firefox for Android add-on for self-hosted Vaultwarden, signed by Mozilla
 
 **Stack:** Python · PyVISA · pyserial · pytest · Linux · systemd · Docker ·
-FastAPI · React · TypeScript
+FastAPI · React · TypeScript · C++ · ESP32 · LVGL
 
 📫 Available for freelance work — remote, fixed-price where possible:
 [steitec.net](https://steitec.net) · [hello@steitec.net](mailto:hello@steitec.net)
