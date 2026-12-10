@@ -43,6 +43,18 @@ libraries and is on PyPI.
 | [test-protocol](https://github.com/steitec/test-protocol) | Turns raw results (JSON, JUnit, CSV) into a printable HTML/PDF test protocol with limits, verdict, input hashes and signature boxes · [PyPI](https://pypi.org/project/test-protocol/) |
 | [scpi-replay](https://github.com/steitec/scpi-replay) | Records SCPI traffic to a real instrument, replays it as a stand-in for CI or as a regression check · [PyPI](https://pypi.org/project/scpi-replay/) |
 
+#### LilyGO T-Deck firmware
+
+ESP32-S3 firmware in C++ for the LilyGO T-Deck handheld. T-Boot keeps several
+firmwares on the device at once; the others run standalone or as a T-Boot slot.
+
+| Project | What it does | Links |
+|---|---|---|
+| [T-Boot](https://github.com/steitec/t-boot) | Mini-OS / multi-firmware launcher: LVGL menu, OTA slots, online catalog; official firmware images run unmodified | **[web flasher](https://steitec.github.io/t-boot/)** · [wiki](https://github.com/steitec/t-boot/wiki) |
+| [T-64](https://github.com/steitec/t-64) | C64 emulator (port of T-HMI-C64): keyboard, trackball joystick, .d64 games from SD, sound | [wiki](https://github.com/steitec/t-64/wiki) |
+| [T-SSH](https://github.com/steitec/t-ssh) | SSH terminal: connection list with favorites, special key bar, xterm-256color | [wiki](https://github.com/steitec/t-ssh/wiki) |
+| [T-Keyboard](https://github.com/steitec/t-keyboard) | Backward-compatible firmware for the T-Deck keyboard (ESP32-C3): backlight sleep/wake commands, key press/release events | [wiki](https://github.com/steitec/t-keyboard/wiki) |
+
 #### Other
 
 - [kiosk-kit](https://github.com/steitec/kiosk-kit) — unattended touch kiosk for Debian/GNOME (touch-wake, update-proof Chromium, Wayland touch calibration)
