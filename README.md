@@ -26,7 +26,7 @@ libraries and is on PyPI.
 
 | Simulator | Protocol | Simulated devices | Links |
 |---|---|---|---|
-| [scpi-sim](https://github.com/steitec/scpi-sim) | SCPI over raw TCP, VXI-11, HiSLIP | 15 real lab instruments (R&S, Keysight, Keithley, Siglent, Rigol, Tektronix) incl. oscilloscopes, wired into a bench | [PyPI](https://pypi.org/project/scpi-sim/) · [wiki](https://github.com/steitec/scpi-sim/wiki) · Docker · **[try it in your browser](https://scpi-sim.steitec.net)** |
+| [scpi-sim](https://github.com/steitec/scpi-sim) | SCPI over raw TCP, VXI-11, HiSLIP | 19 real lab instruments (R&S, Keysight, Agilent, Keithley, Siglent, Rigol, Tektronix) incl. oscilloscopes, wired into a bench | [PyPI](https://pypi.org/project/scpi-sim/) · [wiki](https://github.com/steitec/scpi-sim/wiki) · Docker · **[try it in your browser](https://scpi-sim.steitec.net)** |
 | [modbus-sim](https://github.com/steitec/modbus-sim) | Modbus TCP, RTU over TCP, serial RTU | Eastron SDM630 meter, Omron E5CC controller, SunSpec PV inverter | [PyPI](https://pypi.org/project/modbus-sim/) · [wiki](https://github.com/steitec/modbus-sim/wiki) · Docker · **[try it in your browser](https://modbus-sim.steitec.net)** |
 | [opcua-sim](https://github.com/steitec/opcua-sim) | OPC UA | S7-1500, TwinCAT, PLCnext, CODESYS, Omron NX, Leuze BCL 300 layouts; NE 107 health, alarms & conditions | [PyPI](https://pypi.org/project/opcua-sim/) · [wiki](https://github.com/steitec/opcua-sim/wiki) · Docker · **[try it in your browser](https://opcua-sim.steitec.net)** |
 | [enip-sim](https://github.com/steitec/enip-sim) | EtherNet/IP (CIP) explicit + implicit Class 1 I/O | AC drive, I/O block, generic adapter | [PyPI](https://pypi.org/project/enip-sim/) · [wiki](https://github.com/steitec/enip-sim/wiki) · Docker |
