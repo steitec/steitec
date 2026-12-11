@@ -58,7 +58,7 @@ firmwares on the device at once; the others run standalone or as a T-Boot slot.
 #### Other
 
 - [kiosk-kit](https://github.com/steitec/kiosk-kit) — unattended touch kiosk for Debian/GNOME (touch-wake, update-proof Chromium, Wayland touch calibration)
-- [vaultwarden-for-android](https://github.com/steitec/vaultwarden-for-android) — Firefox for Android add-on for self-hosted Vaultwarden, signed by Mozilla
+- [vaultwarden-for-android](https://github.com/steitec/vaultwarden-for-android) — Firefox for Android add-on for self-hosted Vaultwarden · **[on addons.mozilla.org](https://addons.mozilla.org/firefox/addon/vaultwarden-for-android/)**
 
 **Stack:** Python · PyVISA · pyserial · pytest · Linux · systemd · Docker ·
 FastAPI · React · TypeScript · C++ · ESP32 · LVGL
