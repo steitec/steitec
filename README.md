@@ -46,14 +46,15 @@ libraries and is on PyPI.
 #### LilyGO T-Deck firmware
 
 Firmware for the LilyGO T-Deck handheld (ESP32-S3). T-Boot keeps several
-firmwares on the device at once; T-64 and T-SSH run standalone or as a T-Boot
-slot. T-Linux replaces the whole flash.
+firmwares on the device at once; T-64, t-NES and T-SSH run standalone or as a
+T-Boot slot. T-Linux replaces the whole flash.
 
 | Project | What it does | Links |
 |---|---|---|
 | [T-Boot](https://github.com/steitec/t-boot) | Mini-OS / multi-firmware launcher: LVGL menu, OTA slots, online catalog; official firmware images run unmodified | **[web flasher](https://steitec.github.io/t-boot/)** · [wiki](https://github.com/steitec/t-boot/wiki) |
 | [T-Linux](https://github.com/steitec/t-linux) | Native Linux 7.2 without an emulator, with display, keyboard, trackball, touch, WiFi, SSH, Bash and MicroPython; built on [Linux-on-esp32-S3](https://github.com/paulneja/Linux-on-esp32-S3) by paulneja | **[web flasher](https://steitec.github.io/t-linux/)** · [wiki](https://github.com/steitec/t-linux/wiki) |
 | [T-64](https://github.com/steitec/t-64) | C64 emulator (port of T-HMI-C64): keyboard, trackball joystick, .d64 games from SD, sound | [wiki](https://github.com/steitec/t-64/wiki) |
+| [t-NES](https://github.com/steitec/t-nes) | NES emulator (nofrendo core): keyboard as gamepad (needs T-Keyboard), .nes games from SD, save states, sound | [wiki](https://github.com/steitec/t-nes/wiki) |
 | [T-SSH](https://github.com/steitec/t-ssh) | SSH terminal: connection list with favorites, special key bar, xterm-256color | [wiki](https://github.com/steitec/t-ssh/wiki) |
 | [T-Keyboard](https://github.com/steitec/t-keyboard) | Backward-compatible firmware for the T-Deck keyboard (ESP32-C3): backlight sleep/wake commands, key press/release events | [wiki](https://github.com/steitec/t-keyboard/wiki) |
 
